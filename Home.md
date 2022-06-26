@@ -1,1 +1,1 @@
-Welcome to the practice wiki!
+오신걸 환영합니다.
